@@ -1,0 +1,13 @@
+{
+  "version": "1.0.1",
+  "name": "QIVARO V1.0.1",
+  "notes": "V1.0.1：私有代码仓库 + 公开发布通道；新版启动页与未登录品牌介绍；工作台最大宽度 520px；后台静默下载，下次启动自动升级。",
+  "publishedAt": "2026-11-29T14:47:00Z",
+  "releaseUrl": "https://github.com/thinkbugs/QIVARO-releases",
+  "installer": {
+    "name": "QIVARO_1.0.1_x64-setup.exe",
+    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.1_x64-setup.exe",
+    "sha256": "37d7e2d0a06954c25b62379d38d9f5530a7d636ae194b55628efa27d4afc6dd7",
+    "size": 5382745
+  }
+}
