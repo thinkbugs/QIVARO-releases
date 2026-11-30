@@ -1,13 +1,13 @@
 {
-  "version": "1.0.4",
-  "name": "QIVARO V1.0.4",
-  "notes": "V1.0.4：修复 Windows 通知来源显示为 PowerShell 的问题，Toast 现在以 QIVARO 身份显示；点击新消息通知会恢复主窗口并自动切换到工作台；同时修正会话标题里混入时间文本的问题。",
-  "publishedAt": "2026-11-30T03:50:00Z",
+  "version": "1.0.5",
+  "name": "QIVARO V1.0.5",
+  "notes": "V1.0.5：新增客户洞察，自动从会话提炼孩子年龄/情况、核心痛点、家长情绪、诉求与电话，并生成电话前 30 秒沟通简报；修复「18岁以下」被误当年龄、CRM 痛点为空，以及 CRM pain_point 40 字上限导致回写失败的问题。",
+  "publishedAt": "2026-11-30T04:05:00Z",
   "releaseUrl": "https://github.com/thinkbugs/QIVARO-releases",
   "installer": {
-    "name": "QIVARO_1.0.4_x64-setup.exe",
-    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.4_x64-setup.exe",
-    "sha256": "67a650b1f6f15d18ff43e2ef8e704740f1607f3813179debe4ab2aff5dc21750",
-    "size": 5626782
+    "name": "QIVARO_1.0.5_x64-setup.exe",
+    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.5_x64-setup.exe",
+    "sha256": "c0575247e9d5e012ca113c5629cf0242f53ce9b7d83f2e0a4d7028da9a72522a",
+    "size": 5629272
   }
 }
