@@ -1,30 +1,245 @@
-# QIVARO Downloads
+<div align="center">
+  <img src="./assets/readme-hero.svg" alt="QIVARO — 自主进化的企业客户体验智能平台" width="100%" />
+</div>
 
-**QIVARO · AI 客服智能体 V1.0.4**  
-The Autonomous Customer Experience Platform · 自主进化的企业客户体验智能平台
+<div align="center">
 
-> Every Conversation. Fully Understood.
+**每一段对话，都被完整理解。**
 
-## Download for Windows
+[![Version](https://img.shields.io/badge/version-V1.0-1467ff?style=flat-square)](https://github.com/thinkbugs/QIVARO-releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/thinkbugs/QIVARO/ci.yml?style=flat-square&label=CI)](https://github.com/thinkbugs/QIVARO/actions/workflows/ci.yml)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-1467ff?style=flat-square)](https://github.com/thinkbugs/QIVARO-releases)
+[![License](https://img.shields.io/badge/license-GPL--3.0-4F8CFF?style=flat-square)](LICENSE)
+[![Stack](https://img.shields.io/badge/stack-Tauri%202%20%2B%20Rust%20%2B%20React%2019-24C8DB?style=flat-square)](https://tauri.app/)
 
-- **Installer:** [QIVARO_1.0.4_x64-setup.exe](./QIVARO_1.0.4_x64-setup.exe)
-- **SHA256:** `67a650b1f6f15d18ff43e2ef8e704740f1607f3813179debe4ab2aff5dc21750`
-- **Platform:** Windows 10/11 x64, WebView2 Runtime
+[下载 Windows 版](https://github.com/thinkbugs/QIVARO-releases) · [产品原则](#产品原则) · [信任与安全](#信任与安全) · [路线图](#路线图)
 
-## Update manifest
+**V1.0 · Windows 桌面端 · AI 销售 OS**
 
-The desktop app reads [latest.json](./latest.json) from this public release channel. A newer version is downloaded in the background, SHA256-verified, and applied on the next launch. Automatic installation pauses after three consecutive failures and falls back to a manual download.
-
-## Version notes
-
-V1.0.4 fixes Windows toast identity: notifications now use the registered `com.douyin.aiworkbench` AUMID and display as **QIVARO** instead of Windows PowerShell. Clicking a new-message banner restores the main window and switches the workbench to the conversation tab. It also trims time text accidentally captured in conversation titles.
-
-V1.0.3 added customer-message notifications and tray persistence, plus full configuration export/import for team reuse.
-
-## Source and license
-
-QIVARO is licensed under **GNU General Public License v3.0**. The source repository is private; a corresponding source copy is available to recipients on request. See [SOURCE.md](./SOURCE.md).
+</div>
 
 ---
 
-QIVARO · AI Customer Service Agent
+## 客户体验不是一个队列，而是一段关系。
+
+大多数 AI 客服工具只是让回复变快。**QIVARO 让整段客户对话变得更聪明。**
+
+QIVARO 是面向高信任、高客单、长决策周期业务的自主客户体验平台。它听见问题背后的人，诊断真正的卡点，记住每一个细节，一次只推进一个诚实的下一步，最后把带有完整语境的合格线索交给 CRM——而不是把客户塞进一套话术。
+
+**QIVARO 不是更快的自动回复工具，而是一支永不间断、持续学习、自主执行的 AI 服务团队。** 它面向教育、家庭服务、高端咨询等需要长期信任与专业判断的行业，把「接待、共情、诊断、推进、留资、交接」做成一条可度量、可复盘、持续进化的闭环。
+
+> 顶级销售不追逐成交，他们赢得下一个问题。
+
+---
+
+## 为什么是 QIVARO
+
+| 传统客服 Bot | QIVARO |
+| --- | --- |
+| 回答最后一条消息 | 承接整段客户关系 |
+| 等待 FAQ 命中 | 先诊断，再给建议 |
+| 每轮重新开始 | 记住事实、异议、意向与下一步 |
+| 卡住才转人工 | 带着上下文、历史和判断转人工 |
+| 优化回复速度 | 优化每一个诚实的推进 |
+
+QIVARO 建立在一个简单信念上：在高信任销售里，**成交是理解的副产品。** 产品要做的是抬高每一段对话的下限，而不是承诺一个被写死的结局。
+
+---
+
+## 产品一览
+
+| 维度 | QIVARO |
+| --- | --- |
+| 品类 | 自主客户体验 / AI 销售运营体 |
+| 首个渠道 | 抖音私信，运行在微信 PC 风格桌面工作台中 |
+| 部署 | Windows 10/11 桌面端，本地优先 |
+| CRM | 原生线索创建、查重、跟进与状态同步；CRM 始终是系统记录 |
+| 模型 | OpenAI 兼容接口（DeepSeek、OpenAI 等） |
+| 控制 | 默认人在回路；自动发送需显式开启 |
+| 学习 | 会话级记忆 + 本地可解释的打法排序 |
+
+---
+
+## 六大支柱
+
+### 01 · 全自动接待
+
+QIVARO 用资深运营者的耐心接待每一段对话：先接住情绪，一次只问一个问题，带着上下文处理异议，并给出清晰的下一步。它可以跨会话工作、跟进沉默线索，并在出现危机或合规信号时立即停止。
+
+### 02 · V1.0 销售 OS
+
+对话不是一堆回复，而是一连串决策。销售 OS 追踪客户回合、信息完整度、痛点、异议、购买信号与下一步最佳动作。默认节奏围绕 **5–10 个回合，赢得客户主动提供的电话与销售真正需要的高价值信息** 设计。
+
+电话本身从来不是目标。**目标是赢得开口邀请的权利。** QIVARO 只在价值、信任与真实购买信号出现后低门槛邀约；客户拒绝后不再索要；只记录客户主动提供的号码。
+
+### 03 · 活的会话记忆
+
+每一段对话都有自己的记忆：客户是谁，孩子或当事人正在经历什么，之前试过什么，客户害怕什么、想要什么、出现过哪些异议、下一步该做什么。已经说过的事实不再重复追问。记忆会跨会话延续，并随交接进入 CRM。
+
+### 04 · 自适应打法
+
+QIVARO 不假装一套话术能适配所有人。它会在共情诊断、专业判断、资质证明、低门槛邀约等打法之间选择，并根据真实对话结果在本地学习。学习是透明、可解释的：SQLite 中的使用次数与转化信号，不是隐藏的模型权重训练，也不会上传客户对话。
+
+### 05 · CRM 作为系统记录
+
+QIVARO 不试图取代 CRM，而是把 CRM 喂得更完整。合格对话会变成带有痛点、语境、意向和跟进记录的线索；已经存在的线索会被查重，并以「意向只上调、阶段只前进」的策略更新。负责人、团队指派、公海认领仍然留在 CRM 里完成。
+
+### 06 · 人在回路
+
+没有控制的自主是一颗定时炸弹。QIVARO 默认人在回路：起草、审阅、确认。团队可以显式开启自动发送，但护栏、排除规则、危机处理和审计记录始终保留。运营者随时能看到一条回复为什么被提出，以及接下来会发生什么。
+
+---
+
+## 架构
+
+```mermaid
+flowchart LR
+  A["客户<br/>抖音 / Web 会话"] --> B["页面代理<br/>读取与写入 DOM"]
+  B --> C["销售 OS<br/>状态 · 记忆 · 打法"]
+  C <--> M["模型网关<br/>OpenAI 兼容"]
+  C --> D["护栏<br/>合规 · 联系方式策略"]
+  D --> H{"人在回路"}
+  H -->|"确认"| A
+  H --> O["运营工作台"]
+  C <--> R["CRM<br/>线索 · 跟进 · 状态"]
+  O <--> R
+```
+
+- **页面代理**——受约束的 DOM 层，负责读取对话、自然键入并回读确认；不承载业务逻辑。
+- **销售 OS**——对话大脑：回合状态、信息完整度、记忆、打法选择与下一步策略。
+- **护栏**——合规、联系方式邀约策略、违禁词、危机停止与人工升级。
+- **运营工作台**——人审阅草稿、查看客户记忆、控制自主程度的桌面空间。
+- **CRM 同步**——Rust 侧、凭据隔离的桥梁，在不把密钥暴露给页面的前提下创建和更新线索。
+
+---
+
+## 信任与安全
+
+QIVARO 为那些承受不起鲁莽自动化的团队而设计。
+
+- **默认人在回路。** 自动发送是一个显式、可撤回的选择。
+- **数据本地优先。** 客户记忆、配置与审计日志保存在本地 SQLite；只有配置的模型或 CRM 请求所需的数据才会离开设备。
+- **凭据留在系统保险箱。** API Key 与 CRM Token 存放在 Windows 凭据管理器，只由 Rust 侧读取；密码不落盘。
+- **页面最小权限。** 客户页面只能上报代理事件，无法调用配置、密钥、模型或 CRM 命令。
+- **不伪装。** 不做 UA、指纹或平台检测伪装；它是授权工作流的助手，不是规避工具。
+- **不制造虚假紧迫感。** 不编造名额、案例、效果承诺；客户拒绝后不施压。
+- **CRM 归属留在 CRM。** 负责人、团队指派与公海认领不被助手修改。
+- **更新可验证。** 新版本在缓存或安装前必须通过 SHA256 校验。
+
+---
+
+## 下载与快速开始
+
+### 下载
+
+从公开的 **[QIVARO-releases](https://github.com/thinkbugs/QIVARO-releases)** 获取最新 Windows 版本。代码仓库可以保持私有，安装包与更新清单通过公开的发布仓库提供。
+
+| 要求 | 建议 |
+| --- | --- |
+| 系统 | Windows 10 或 11，64 位 |
+| 运行时 | Microsoft Edge WebView2 |
+| 内存 | 8 GB 及以上 |
+| 网络 | 可访问你的模型接口与 CRM |
+
+### 首次运行
+
+1. 安装并启动 QIVARO。
+2. 使用 CRM 账号登录。只有 CRM 登录成功后，工作台才会解锁。
+3. 打开一段对话。QIVARO 会建立客户记忆，并给出下一步最佳动作。
+4. 从人在回路模式开始：先审阅草稿、洞察与护栏，再决定是否发送。
+5. 当工作流已经可信，再在设置中开启自主接待。
+
+### 配置你的团队
+
+- 知识库、语气与禁用表达
+- 销售 OS 回合目标、信息门槛与联系方式邀约策略
+- 排除词、排除昵称与排除手机号
+- CRM 同步、查重与跟进节奏
+- 模型接口与团队知识边界
+
+---
+
+## 从源码构建
+
+QIVARO 桌面端基于 Tauri 2 + Rust + React 19 + TypeScript，当前面向 Windows 10/11。
+
+前置条件：Node.js 20+、Rust stable（MSVC）、Visual Studio C++ Build Tools、WebView2 Runtime。
+
+```bash
+git clone https://github.com/thinkbugs/QIVARO.git
+cd QIVARO
+npm ci
+npm run agent:build
+npm run tauri:dev
+```
+
+构建安装包：
+
+```bash
+npm run tauri:build
+```
+
+更完整的架构、数据目录、安全边界与发布说明见 [DEVELOPMENT.md](./DEVELOPMENT.md)。
+
+---
+
+## 更新机制
+
+QIVARO 会在后台检查公开的 QIVARO-releases 发布通道（`latest.json`）。当新版本带有经过验证的安装包时：
+
+1. 后台下载安装包并校验 SHA256。
+2. 下次启动时，在打开工作台之前再次校验缓存并应用更新。
+3. 如果自动安装连续失败 3 次，则暂停该版本自动升级，引导手动下载，避免启动循环。
+
+不会执行任何未经验证的二进制文件。
+
+---
+
+## 产品原则
+
+1. **先共情，再谈事实。** 一个正在困境中的人，先需要被理解，而不是先听功能列表。
+2. **一次只问一个问题。** 对话不是表单。
+3. **记忆优先于重复。** 不让客户重复已经说过的事。
+4. **证据优先于编造。** 知识库是事实来源；不确定就诚实处理。
+5. **交接优先于施压。** 下一步需要人时，带着上下文交接，而不是继续逼单。
+6. **隐私默认优先。** 离开设备的数据越少越好。
+
+---
+
+## 诚实的能力边界
+
+QIVARO 是一套系统，不是一句承诺。
+
+- 结果取决于知识库质量、模型接口与真实对话内容。
+- 「自适应打法」是本地、可解释的对话策略排序，不是无限制的模型自我修改，也不训练客户数据。
+- 自动发送依赖平台稳定性、账号授权与运营者的风险设置。
+- QIVARO 不替代 CRM 归属、销售判断与团队的关怀责任。
+- 不宣称每一段对话都能拿到电话。产品设计的是「赢得开口邀请的权利」，以及知道什么时候不该开口。
+
+---
+
+## 路线图
+
+- 接入抖音私信之外的更多客户渠道
+- 团队级对话质量与教练分析
+- 更深的 CRM 工作流自动化，同时保持归属在 CRM
+- 签名更新链路与企业部署控制
+- 面向多决策人家庭与企业对话的更丰富记忆结构
+
+有值得更好运营者的工作流？欢迎在本仓库提交 Issue 或 Discussion。
+
+---
+
+## 许可证
+
+QIVARO 以 **GNU General Public License v3.0** 发布。详见 [LICENSE](./LICENSE)。
+
+---
+
+<div align="center">
+
+**QIVARO** · 自主进化的企业客户体验智能平台
+
+每一段对话，都被完整理解。
+
+</div>
