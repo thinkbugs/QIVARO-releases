@@ -1,13 +1,13 @@
 {
-  "version": "1.0.1",
-  "name": "QIVARO V1.0.1",
-  "notes": "V1.0.1：私有代码仓库 + 公开发布通道；新版启动页与未登录品牌介绍；工作台最大宽度 520px；后台静默下载，下次启动自动升级。",
-  "publishedAt": "2026-11-29T14:47:00Z",
+  "version": "1.0.2",
+  "name": "QIVARO V1.0.2",
+  "notes": "V1.0.2：全面重做工作台表单与设置界面；统一输入框、下拉、开关与卡片规范；长列表改为文本域；设置导航增加滚动高亮；修复未显式 type 的输入框样式丢失。",
+  "publishedAt": "2026-11-30T02:20:00Z",
   "releaseUrl": "https://github.com/thinkbugs/QIVARO-releases",
   "installer": {
-    "name": "QIVARO_1.0.1_x64-setup.exe",
-    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.1_x64-setup.exe",
-    "sha256": "37d7e2d0a06954c25b62379d38d9f5530a7d636ae194b55628efa27d4afc6dd7",
-    "size": 5382745
+    "name": "QIVARO_1.0.2_x64-setup.exe",
+    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.2_x64-setup.exe",
+    "sha256": "7bb03e50315a1e47271d4c70022e2d32cef4ecdcb7d201a0a38b03bb514d6cb7",
+    "size": 5376904
   }
 }
