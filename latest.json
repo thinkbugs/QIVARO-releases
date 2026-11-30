@@ -1,13 +1,13 @@
 {
-  "version": "1.0.3",
-  "name": "QIVARO V1.0.3",
-  "notes": "V1.0.3：新增客户新消息系统通知、应用内提醒、未读角标与托盘常驻；关闭窗口可隐藏到托盘并继续接收消息；新增完整配置导出/导入，方便团队复用（不含 CRM 登录态与客户数据）。",
-  "publishedAt": "2026-11-30T03:20:00Z",
+  "version": "1.0.4",
+  "name": "QIVARO V1.0.4",
+  "notes": "V1.0.4：修复 Windows 通知来源显示为 PowerShell 的问题，Toast 现在以 QIVARO 身份显示；点击新消息通知会恢复主窗口并自动切换到工作台；同时修正会话标题里混入时间文本的问题。",
+  "publishedAt": "2026-11-30T03:50:00Z",
   "releaseUrl": "https://github.com/thinkbugs/QIVARO-releases",
   "installer": {
-    "name": "QIVARO_1.0.3_x64-setup.exe",
-    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.3_x64-setup.exe",
-    "sha256": "be53e902b6b1a2565838dcede29ecfb7b437d92eebaac10c105aa92ce44816dd",
-    "size": 5617496
+    "name": "QIVARO_1.0.4_x64-setup.exe",
+    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.4_x64-setup.exe",
+    "sha256": "67a650b1f6f15d18ff43e2ef8e704740f1607f3813179debe4ab2aff5dc21750",
+    "size": 5626782
   }
 }
