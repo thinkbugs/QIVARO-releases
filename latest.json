@@ -1,13 +1,13 @@
 {
-  "version": "1.0.5",
-  "name": "QIVARO V1.0.5",
-  "notes": "V1.0.5：新增客户洞察，自动从会话提炼孩子年龄/情况、核心痛点、家长情绪、诉求与电话，并生成电话前 30 秒沟通简报；修复「18岁以下」被误当年龄、CRM 痛点为空，以及 CRM pain_point 40 字上限导致回写失败的问题。",
-  "publishedAt": "2026-11-30T04:05:00Z",
+  "version": "1.0.6",
+  "name": "QIVARO V1.0.6",
+  "notes": "V1.0.6：招生线索意向评分改为电话、孩子情况、年龄与紧迫度加权，避免客户已留电话和明确痛点却被判为低意向；达到阈值后自动同步 CRM。CRM 备注会更新为最新客户洞察，并清除过期的意向文本。",
+  "publishedAt": "2026-11-30T04:18:00Z",
   "releaseUrl": "https://github.com/thinkbugs/QIVARO-releases",
   "installer": {
-    "name": "QIVARO_1.0.5_x64-setup.exe",
-    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.5_x64-setup.exe",
-    "sha256": "c0575247e9d5e012ca113c5629cf0242f53ce9b7d83f2e0a4d7028da9a72522a",
-    "size": 5629272
+    "name": "QIVARO_1.0.6_x64-setup.exe",
+    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.6_x64-setup.exe",
+    "sha256": "3e0425f136020a761b2689dc6f778c923a6df7a9982025e44ec4e185c2c886a8",
+    "size": 5628155
   }
 }
