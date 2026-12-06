@@ -1,0 +1,13 @@
+{
+  "version": "1.0.7",
+  "name": "QIVARO V1.0.7 macOS",
+  "notes": "macOS 通用包，同时支持 Intel 与 Apple Silicon。安装后需在“系统设置 → 隐私与安全性”允许通知/辅助功能；未签名版本首次打开可右键选择“打开”。",
+  "publishedAt": "2026-12-06T11:08:52Z",
+  "releaseUrl": "https://github.com/thinkbugs/QIVARO-releases/releases/tag/v1.0.7-macos",
+  "installer": {
+    "name": "QIVARO-1.0.7-macos-universal.dmg",
+    "url": "https://github.com/thinkbugs/QIVARO-releases/releases/download/v1.0.7-macos/QIVARO-1.0.7-macos-universal.dmg",
+    "sha256": "3383b92c2d7222639d27aa113797d71046a1b54de03b48cc25c66b0023ded831",
+    "size": 18125795
+  }
+}
