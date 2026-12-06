@@ -1,13 +1,13 @@
 {
-  "version": "1.0.6",
-  "name": "QIVARO V1.0.6",
-  "notes": "V1.0.6：招生线索意向评分改为电话、孩子情况、年龄与紧迫度加权，避免客户已留电话和明确痛点却被判为低意向；达到阈值后自动同步 CRM。CRM 备注会更新为最新客户洞察，并清除过期的意向文本。",
-  "publishedAt": "2026-11-30T04:18:00Z",
+  "version": "1.0.7",
+  "name": "QIVARO V1.0.7",
+  "notes": "V1.0.7：新增 macOS 通用客户端（Intel + Apple Silicon），与 Windows 版功能对齐：新消息通知、托盘常驻、客户洞察、CRM 自动协同与配置迁移。Windows 继续使用 NSIS 安装包。",
+  "publishedAt": "2026-12-06T11:15:00Z",
   "releaseUrl": "https://github.com/thinkbugs/QIVARO-releases",
   "installer": {
-    "name": "QIVARO_1.0.6_x64-setup.exe",
-    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.6_x64-setup.exe",
-    "sha256": "3e0425f136020a761b2689dc6f778c923a6df7a9982025e44ec4e185c2c886a8",
-    "size": 5628155
+    "name": "QIVARO_1.0.7_x64-setup.exe",
+    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.7_x64-setup.exe",
+    "sha256": "79e0e13994feda8b74b74dc79adaba00ce952fd933495b046c1741f3dbe000bc",
+    "size": 5636141
   }
 }
