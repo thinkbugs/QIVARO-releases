@@ -1,13 +1,13 @@
 {
-  "version": "1.0.7",
-  "name": "QIVARO V1.0.7",
-  "notes": "V1.0.7：新增 macOS 通用客户端（Intel + Apple Silicon），与 Windows 版功能对齐：新消息通知、托盘常驻、客户洞察、CRM 自动协同与配置迁移。Windows 继续使用 NSIS 安装包。",
-  "publishedAt": "2026-12-06T11:15:00Z",
+  "version": "1.0.8",
+  "name": "QIVARO V1.0.8",
+  "notes": "V1.0.8：跨会话巡检全面修复：4 秒巡检、切换后等待会话内容稳定、失败自动重试、自动回复完成后才切回原会话、切回后继续处理原会话新消息；忽略群聊/系统消息/草稿，支持从 CRM 视图自动切回会话并恢复视图。",
+  "publishedAt": "2027-01-01T09:50:00Z",
   "releaseUrl": "https://github.com/thinkbugs/QIVARO-releases",
   "installer": {
-    "name": "QIVARO_1.0.7_x64-setup.exe",
-    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.7_x64-setup.exe",
-    "sha256": "79e0e13994feda8b74b74dc79adaba00ce952fd933495b046c1741f3dbe000bc",
-    "size": 5636141
+    "name": "QIVARO_1.0.8_x64-setup.exe",
+    "url": "https://raw.githubusercontent.com/thinkbugs/QIVARO-releases/main/QIVARO_1.0.8_x64-setup.exe",
+    "sha256": "5d7446d83ff4e3bcf18b383af86b3fd960e5a9dd28755b4f93cb24814dad53c7",
+    "size": 5632229
   }
 }
